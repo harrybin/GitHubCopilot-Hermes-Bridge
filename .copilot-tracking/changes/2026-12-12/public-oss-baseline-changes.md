@@ -44,11 +44,11 @@ The baseline is published on its feature branch and deliberately excludes live n
 ### Existing public history retained
 
 * Affected plan area or markers: `P03-T01`, confirmed direction, planning readiness, and risks.
-* What changed: The pre-existing initial commit will remain unchanged.
-* Why: The user accepted retaining its metadata and directed publication.
+* What changed: The curated baseline is added on top of the existing empty public initial commit, which remains unchanged; no private history is imported.
+* Why: The user accepted retaining the initial commit and its metadata and directed publication without rewriting history.
 * Triggering evidence: User-directed follow-up.
 * User answer or decision: Retain the initial history; commit and push the curated changes.
-* Reconciliation performed: Updated the decision, risk, blocker, and implementation status.
+* Reconciliation performed: Updated the phase goal, task requirements and details, source description, decision, risk, blocker, and implementation status; completed markers remain unchanged.
 * Planning and critique state: Ready; critique remains skipped by coordinator direction.
 
 ## Business Alignment

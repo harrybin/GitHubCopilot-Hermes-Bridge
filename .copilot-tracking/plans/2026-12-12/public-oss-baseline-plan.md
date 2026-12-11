@@ -105,7 +105,7 @@ Dependencies:
 ### [x] P03: Validate and publish
 
 Goals:
-* Verify the exact public content and publish only a clean fresh-history commit.
+* Verify and publish the curated baseline on top of the existing empty public initial commit without rewriting history.
 
 Dependencies:
 * `P02`.
@@ -120,10 +120,11 @@ Goals:
 
 Requirements:
 * `FR-005`, `NFR-001`, `NFR-002`, `NFR-003`.
+* Preserve the existing public initial commit and its metadata; do not import private repository history.
 
 Details:
 * Run focused tests, CI-equivalent commands, secret scanning and a review of tracked files and public history.
-* Commit and push only after checks pass; independently verify the remote tree and commit. Record publication blockers without claiming success.
+* Commit the curated baseline on top of the existing empty public initial commit and push only after checks pass; independently verify the remote tree and commit. Record publication blockers without claiming success.
 
 References:
 * Assignment: public-only publication and exact commit reporting.
@@ -198,7 +199,7 @@ Dependencies:
 ## Sources
 
 * Assignment: confirmed user request and publication boundaries.
-* Current repository: fresh Git history with an empty tracked tree.
+* Current repository: an existing public initial commit with an empty tracked tree, retained by user direction.
 
 ## Critique Disposition
 
