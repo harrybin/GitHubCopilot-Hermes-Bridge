@@ -8,13 +8,13 @@
 
 ## Execution Status
 
-* Status: In progress; full plan in scope, `P03-T01` is being validated and published.
-* Completed scope markers: `P01`, `P01-T01`, `P02`, `P02-T01`.
-* Remaining active-plan markers: `P03`, `P03-T01`.
+* Status: Complete; full plan in scope.
+* Completed scope markers: `P01`, `P01-T01`, `P02`, `P02-T01`, `P03`, `P03-T01`.
+* Remaining active-plan markers: None.
 
 ## Execution Summary
 
-The local baseline is implemented and deliberately excludes live notification behavior. The user directed retaining the existing public initial commit and its metadata.
+The baseline is published on its feature branch and deliberately excludes live notification behavior. The user directed retaining the existing public initial commit and its metadata.
 
 ## Completed Work
 
@@ -30,7 +30,14 @@ The local baseline is implemented and deliberately excludes live notification be
 * Related phase or task: `P02-T01`
 * Files: [package.json](../../../package.json), [src/status.js](../../../src/status.js), [test/status.test.js](../../../test/status.test.js), [.github/workflows/ci.yml](../../../.github/workflows/ci.yml).
 * Behavior or functionality changed: An offline status command reports that the bridge is disabled and rejects unsupported arguments; CI runs the same focused test and syntax checks on Node 22 and 24.
-* Validation: Two tests, syntax checks, and the status command passed locally on Node 24; the hosted matrix has not run.
+* Validation: Two tests and syntax checks passed locally on Node 22 and 24, and the baseline commit passed hosted CI.
+
+### Validated public branch
+
+* Related phase or task: `P03-T01`
+* Files: All 15 files in the curated public baseline.
+* Behavior or functionality changed: The public branch now contains the baseline without importing private repository history.
+* Validation: Node 22 and 24 checks, the scoped-file review, and Gitleaks passed; the remote tree matched the baseline commit and its hosted CI passed.
 
 ## Implementation-Time Plan Updates
 
@@ -57,11 +64,12 @@ The local baseline is implemented and deliberately excludes live notification be
 | Secret scan and sensitive-pattern review | Public working tree | Passed | Gitleaks and targeted content review found no matches. |
 | Public target | Repository metadata and current branch | Passed | The authorized target is public and the current default branch contains an empty initial commit. |
 | GitHub CLI authentication | GitHub account | Passed | The saved account works after removing process-local token overrides. |
-| Remote verification of baseline | Public repository | Pending | Verify after push. |
+| Remote verification of baseline | Public repository | Passed | Remote tree matched all 15 local files at baseline commit `7f491b2e6b5a44ff6c2238f7ff2fc3b822b6b82e`. |
+| Hosted CI | Baseline commit | Passed | Both Node matrix jobs completed successfully. |
 
 ## Pre-Review Reconciliation
 
-* Publication in progress; remote verification remains.
+* The baseline commit, remote tree, and checks were verified; this record captures the final reconciliation.
 
 ## Blockers
 
@@ -69,7 +77,7 @@ The local baseline is implemented and deliberately excludes live notification be
 
 ## Remaining Work
 
-* `P03` and `P03-T01`: validate, commit, push, and verify the remote.
+* None.
 
 ## Follow-Up Items
 
@@ -77,6 +85,6 @@ The local baseline is implemented and deliberately excludes live notification be
 
 ## Return-to-Caller State
 
-* Implementation execution status: In progress, full plan in scope; `P01` and `P02` are complete.
-* Review readiness: Local implementation is available for review; publication remains in progress.
+* Implementation execution status: Complete, full plan in scope.
+* Review readiness: The published baseline is ready for review.
 * Continuation owner: Assigned session.

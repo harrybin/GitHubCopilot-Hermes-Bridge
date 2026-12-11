@@ -10,8 +10,8 @@
 
 * Bottom line: Establish an English open-source baseline and an explicitly non-operational status command in the new public repository.
 * Why this matters: Contributors need a truthful starting point, governance, and reproducible checks before any bridge can be released.
-* Planning result: Complete; local implementation is ready for publication.
-* Confidence and uncertainty: The existing initial commit is retained as directed; hosted CI remains unverified until publication.
+* Planning result: Complete; the validated baseline was published on its feature branch.
+* Confidence and uncertainty: The existing initial commit is retained as directed; the initial baseline commit passed hosted CI.
 
 ### What You May Not Know
 
@@ -102,7 +102,7 @@ Dependencies:
 * `P01-T01`.
 
 <!-- rpi:phase id=P03 -->
-### [ ] P03: Validate and publish
+### [x] P03: Validate and publish
 
 Goals:
 * Verify the exact public content and publish only a clean fresh-history commit.
@@ -113,7 +113,7 @@ Dependencies:
 Changes in the map: Publication verifies all new parts.
 
 <!-- rpi:task id=P03-T01 -->
-#### [ ] P03-T01: Validate content and publish
+#### [x] P03-T01: Validate content and publish
 
 Goals:
 * Confirm the checks, content safety, commit, and public remote state.
