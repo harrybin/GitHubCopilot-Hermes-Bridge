@@ -1,0 +1,16 @@
+{
+  "name": "github-copilot-hermes-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A non-operational research prototype for a GitHub Copilot and Hermes bridge.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^22.0.0 || ^24.0.0"
+  },
+  "scripts": {
+    "start": "node src/status.js",
+    "test": "node --test",
+    "check": "node --check src/status.js && node --check test/status.test.js"
+  }
+}
